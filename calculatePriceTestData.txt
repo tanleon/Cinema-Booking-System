@@ -1,0 +1,45 @@
+Adult, Normal, Weekday (excluding Wednesday), 12:00, 9.00
+Adult, Normal, Weekday (excluding Wednesday), 14:00, 10.00
+Adult,  Normal ,  Wednesday ,  12:00 , 8.00
+Adult,  Normal ,  Public Holiday & Wednesday ,  12:00 , 10.00
+Adult,  Normal ,  Weekend ,  12:00 , 12.00
+Adult,  Normal ,  Public Holiday ,  12:00 , 12.00
+Adult,  Normal ,  Public Holiday & Weekend ,  12:00 , 12.00
+Adult,  3D ,  Weekday (excluding Wednesday) ,  12:00 , 13.00
+Adult,  IMAX ,  Weekday (excluding Wednesday) ,  12:00 , 13.00
+OKU , Normal ,  Weekday (excluding Wednesday) ,  12:00 , 8.55
+OKU , Normal ,  Weekday (excluding Wednesday) ,  14:00 , 9.50
+OKU ,  Normal ,  Wednesday ,  12:00 , 7.60
+OKU ,  Normal ,  Public Holiday & Wednesday ,  12:00 , 9.60
+OKU ,  Normal ,  Public Holiday ,  12:00 , 11.50
+OKU ,  Normal ,  Public Holiday & Weekend ,  12:00 , 11.50
+OKU ,  3D ,  Weekday (excluding Wednesday) ,  12:00 , 12.55
+OKU ,  IMAX ,  Weekday (excluding Wednesday) ,  12:00 , 12.55
+Senior ,  Normal ,  Weekday (excluding Wednesday) ,  12:00 , 9.00
+Senior ,  Normal ,  Wednesday ,  12:00 , 8.00
+Senior ,  Normal ,  Public Holiday & Wednesday ,  12:00 , 10.00
+Senior ,  Normal ,  Weekend ,  12:00 , 11.00
+Senior ,  Normal ,  Public Holiday ,  12:00 , 11.00
+Senior ,  Normal ,  Public Holiday & Weekend ,  12:00 , 11.00
+Senior ,  3D ,  Weekday (excluding Wednesday) ,  12:00 , 13.00
+Senior ,  IMAX ,  Weekday (excluding Wednesday) ,  12:00 , 13.00
+Children ,  Normal ,  Weekday (excluding Wednesday) ,  12:00 , 9.00
+Children ,  Normal ,  Wednesday ,  12:00 , 8.00
+Children ,  Normal ,  Public Holiday & Wednesday ,  12:00 , 10.00
+Children ,  Normal ,  Weekend ,  12:00 , 11.00
+Children ,  Normal ,  Public Holiday ,  12:00 , 11.00
+Children ,  Normal ,  Public Holiday & Weekend ,  12:00 , 11.00
+Children ,  3D ,  Weekday (excluding Wednesday) ,  12:00 , 13.00
+Children ,  IMAX ,  Weekday (excluding Wednesday) ,  12:00 , 13.00
+Student ,  Normal ,  Weekday (excluding Wednesday) ,  16:00 , 9.00
+Student ,  Normal ,  Weekday (excluding Wednesday) ,  19:00 , 10.00
+Student ,  Normal ,  Wednesday ,  12:00 , 8.00
+Student ,  Normal ,  Public Holiday & Wednesday ,  12:00 , 10.00
+Student ,  Normal ,  Weekend ,  12:00 , 11.00
+Student ,  Normal ,  Public Holiday ,  12:00 , 11.00
+Student ,  Normal ,  Public Holiday & Weekend ,  12:00 , 11.00
+Student ,  3D ,  Weekday (excluding Wednesday) ,  12:00 , 13.00
+Student ,  IMAX ,  Weekday (excluding Wednesday) ,  12:00 , 13.00
+Adult ,  Normal ,  InvalidShowtime ,  12:00 , IllegalArgumentException
+Adult ,  Normal ,  Weekday (excluding Wednesday) ,  25:00 , IllegalArgumentException
+Adult ,  Normal ,  Weekday (excluding Wednesday) ,  invalid time , IllegalArgumentException

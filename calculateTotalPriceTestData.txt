@@ -1,0 +1,14 @@
+0, 0, 0, 0, 0, Weekday (excluding Wednesday), 12:00, Normal, 0.00
+1, 0, 0, 0, 0, Weekday (excluding Wednesday), 12:00, Normal, 9.00
+1, 1, 0, 0, 0, Weekend, 14:00, Normal, 23.00
+1, 1, 0, 0, 1, Public Holiday, 12:00, Normal, 34.00
+0, 0, 0, 1, 0, Wednesday, 12:00, Normal, 8.00
+0, 0, 1, 0, 0, Public Holiday & Weekend, 12:00, IMAX, 15.50
+10, 10, 10, 10, 10, Public Holiday & Wednesday, 12:00, 3D, 696.00
+2, 1, 1, 2, 1, Public Holiday, 14:00, Normal, 79.50
+1, 0, 0, 0, 0, Public Holiday, 12:00, IMAX, 16.00
+1, 0, 0, 0, 0, Weekday (excluding Wednesday), 12:00, Normal, 9.00
+-1, 1, 0, 0, 0, Weekday (excluding Wednesday), 12:00, Normal, IllegalArgumentException
+2, 1, 0, 1, 1, InvalidCategory, 12:00, Normal, IllegalArgumentException
+2, 1, 0, 1, 1, Weekday, Normal, 25:00, IllegalArgumentException
+2, 1, 1, 1, 1, Weekday, InvalidCategory, 12:00, IllegalArgumentException

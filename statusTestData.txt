@@ -1,0 +1,3 @@
+0,Fully Booked
+1,Available
+50,Available
